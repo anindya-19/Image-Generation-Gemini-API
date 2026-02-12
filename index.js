@@ -9,7 +9,7 @@ async function generateImage(){
 
     try{
         const response = await ai.models.generateImages({
-            model:'imagen-3.0-generate-002',
+            model:'gemini-3-pro-image-preview',
             prompt:'A 16th century woman with long brown hair standing in front of a green vista with cloudy skies. She is looking at the viewer with a faint smileon her lips',
             config:{
                 numberOfImages:1,
